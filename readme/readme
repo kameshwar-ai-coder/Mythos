@@ -1141,3 +1141,14 @@ project/
 │       └── database/
 │
 └── README.md
+
+
+frontend: 
+
+cd e:\Mythos\frontend
+npm run dev
+
+backend:
+
+cd e:\Mythos\backend
+uvicorn app.main:app --port 8000 --reload
